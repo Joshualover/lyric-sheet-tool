@@ -1,0 +1,18 @@
+# 桌面版构建产物（网页版仓库不包含）
+electron-app/
+tauri-app/
+node_modules/
+
+# 本地工具数据
+.workbuddy/
+*.log
+*_out.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
